@@ -1,0 +1,47 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="860" height="456" viewBox="0 0 860 456" role="img" aria-label="Sushant Mali terminal (steeef zsh theme)">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .white { fill: #e6edf3; }
+      .purple { fill: #af87ff; }
+      .orange { fill: #d75f00; }
+      .lime { fill: #87ff00; }
+      .turq { fill: #5fd7ff; }
+      .green { fill: #3fb950; }
+      .dim { fill: #6e7681; }
+    </style>
+  </defs>
+  <rect width="860" height="456" rx="14" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="859" height="455" rx="14" fill="none" stroke="#30363d"/>
+  <path d="M0 14a14 14 0 0 1 14-14h832a14 14 0 0 1 14 14v34H0z" fill="#161b22"/>
+  <line x1="0" y1="48" x2="860" y2="48" stroke="#30363d"/>
+  <circle cx="28" cy="24" r="6" fill="#ff5f56"/>
+  <circle cx="50" cy="24" r="6" fill="#ffbd2e"/>
+  <circle cx="72" cy="24" r="6" fill="#27c93f"/>
+  <text x="430" y="29" text-anchor="middle" class="mono" font-size="13" fill="#8b949e">Sushant Mali — zsh</text>
+
+  <g class="mono" font-size="17">
+    <!-- 1 -->
+    <text x="36" y="88"><tspan class="purple">guest</tspan><tspan class="white"> at </tspan><tspan class="orange">localhost</tspan><tspan class="white"> in </tspan><tspan class="lime">~</tspan><tspan class="white"> </tspan><tspan class="turq">(main)</tspan></text>
+    <text x="824" y="88" text-anchor="end" class="green">0</text>
+    <text x="36" y="116"><tspan class="green">$</tspan><tspan class="white"> whoami</tspan></text>
+    <text x="36" y="144" class="white">Sushant Mali</text>
+
+    <!-- 2 -->
+    <text x="36" y="190"><tspan class="purple">guest</tspan><tspan class="white"> at </tspan><tspan class="orange">localhost</tspan><tspan class="white"> in </tspan><tspan class="lime">~</tspan><tspan class="white"> </tspan><tspan class="turq">(main)</tspan></text>
+    <text x="824" y="190" text-anchor="end" class="green">0</text>
+    <text x="36" y="218"><tspan class="green">$</tspan><tspan class="white"> cat focus.txt</tspan></text>
+    <text x="36" y="246" class="white">web security · bug bounty · CTF</text>
+
+    <!-- 3 -->
+    <text x="36" y="292"><tspan class="purple">guest</tspan><tspan class="white"> at </tspan><tspan class="orange">localhost</tspan><tspan class="white"> in </tspan><tspan class="lime">~</tspan><tspan class="white"> </tspan><tspan class="turq">(main)</tspan></text>
+    <text x="824" y="292" text-anchor="end" class="green">0</text>
+    <text x="36" y="320"><tspan class="green">$</tspan><tspan class="white"> team</tspan></text>
+    <text x="36" y="348" class="white">CTF player @ Unkn3wnDB</text>
+
+    <!-- 4 -->
+    <text x="36" y="394"><tspan class="purple">guest</tspan><tspan class="white"> at </tspan><tspan class="orange">localhost</tspan><tspan class="white"> in </tspan><tspan class="lime">~</tspan><tspan class="white"> </tspan><tspan class="turq">(main)</tspan></text>
+    <text x="824" y="394" text-anchor="end" class="green">0</text>
+    <text x="36" y="422"><tspan class="green">$</tspan><tspan class="green"> ▊</tspan></text>
+  </g>
+</svg>
