@@ -1,4 +1,4 @@
-﻿# Hey, I'm Sushant Mali
+# Hey, I'm Sushant Mali
 
 **Security Researcher | Bug Bounty Hunter | CTF Player**
 
