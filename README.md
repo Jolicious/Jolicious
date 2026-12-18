@@ -1,7 +1,10 @@
 ﻿## Sushant Mali
 
-Web security researcher focused on bug bounty and CTF.
-CTF player at [Unkn3wnDB](https://unkn3wndb.site).
+Web security researcher and CTF player at [Unkn3wnDB](https://unkn3wndb.site).
+
+I test web applications, report vulnerabilities through responsible disclosure, and compete in CTF.
+
+`web security` · `bug bounty` · `CTF`
 
 <p>
   <a href="https://unkn3wndb.site"><img alt="Website" src="https://img.shields.io/badge/Website-unkn3wndb.site-0d1117?style=for-the-badge&labelColor=0d1117"></a>
