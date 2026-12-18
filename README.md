@@ -1,10 +1,13 @@
-﻿## Sushant Mali
+﻿# Hey, I'm Sushant Mali
 
-Web security researcher and CTF player at [Unkn3wnDB](https://unkn3wndb.site).
+**Security Researcher | Bug Bounty Hunter | CTF Player**
 
-I test web applications, report vulnerabilities through responsible disclosure, and compete in CTF.
+Security researcher focused on web application security, vulnerability research, and responsible disclosure. I test web applications, report vulnerabilities, and compete in CTF with [Unkn3wnDB](https://unkn3wndb.site).
 
-`web security` · `bug bounty` · `CTF`
+- 🛡️ Focused on web security, bug bounty, and CTF
+- 🤝 CTF player at Unkn3wnDB
+- 🏆 Hall of Fame (Unkn3wnDB): Ably, EPA, Process.st, U.S. Commerce, UNDP Myanmar
+- 📫 Reach me through the links below
 
 <p>
   <a href="https://unkn3wndb.site"><img alt="Website" src="https://img.shields.io/badge/Website-unkn3wndb.site-0d1117?style=for-the-badge&labelColor=0d1117"></a>
