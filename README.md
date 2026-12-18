@@ -2,11 +2,11 @@
 
 **Security Researcher | Bug Bounty Hunter | CTF Player**
 
-Security researcher focused on web application security, vulnerability research, and responsible disclosure. I test web applications, report vulnerabilities, and compete in CTF with [Unkn3wnDB](https://unkn3wndb.site).
+Security researcher focused on web application security, vulnerability research, and responsible disclosure. Actively exploring security vulnerabilities, participating in bug bounty programs, and competing in CTFs with [**Unkn3wnDB**](https://unkn3wndb.site).
 
 - 🛡️ Focused on web security, bug bounty, and CTF
-- 🤝 CTF player at Unkn3wnDB
-- 🏆 Hall of Fame: [Process.st](https://www.process.st/responsible-disclosure/#:~:text=Sushant%20Mali)
+- 🤝 CTF player at **Unkn3wnDB**
+- 🏆 Hall of Fame: [**Process.st**](https://www.process.st/responsible-disclosure/#:~:text=Sushant%20Mali)
 - 📫 Reach me through the links below
 
 <p>
