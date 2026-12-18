@@ -1,5 +1,5 @@
 ﻿<p align="center">
-  <img src="terminal-zsh.svg" alt="Sushant Mali — terminal" width="860">
+  <img src="terminal-prompt.svg" alt="Sushant Mali — terminal" width="860">
 </p>
 
 <p align="center">
