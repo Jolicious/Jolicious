@@ -6,7 +6,7 @@ Security researcher focused on web application security, vulnerability research,
 
 - 🛡️ Focused on web security, bug bounty, and CTF
 - 🤝 CTF player at Unkn3wnDB
-- 🏆 [Process.st Hall of Fame](https://www.process.st/responsible-disclosure/#:~:text=Sushant%20Mali)
+- 🏆 Hall of Fame: [Process.st](https://www.process.st/responsible-disclosure/#:~:text=Sushant%20Mali)
 - 📫 Reach me through the links below
 
 <p>
