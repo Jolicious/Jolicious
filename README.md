@@ -3,7 +3,7 @@
 Web security researcher focused on bug bounty and CTF.
 CTF player at [Unkn3wnDB](https://unkn3wndb.site).
 
-<p align="center">
+<p>
   <a href="https://unkn3wndb.site"><img alt="Website" src="https://img.shields.io/badge/Website-unkn3wndb.site-0d1117?style=for-the-badge&labelColor=0d1117"></a>
   <br>
   <a href="https://hackerone.com/joliciousb4"><img alt="HackerOne" src="https://img.shields.io/badge/HackerOne-joliciousb4-ff6126?style=for-the-badge&logo=hackerone&logoColor=white&labelColor=1a1a1a"></a>
